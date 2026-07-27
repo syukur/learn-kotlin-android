@@ -18,6 +18,7 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -89,8 +90,12 @@ fun CourseItem(
                 Row(
                     modifier = Modifier.padding(start = 16.dp)
                 ) {
-                    Image(
-                        painterResource(R.drawable.ic_grain),
+//                    Image(
+//                        painterResource(R.drawable.ic_grain),
+//                        contentDescription = null
+//                    )
+                    Icon(
+                        painter = painterResource(R.drawable.ic_grain),
                         contentDescription = null
                     )
                     Text(
